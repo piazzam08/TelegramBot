@@ -28,9 +28,9 @@ public class BotCiaoBot implements LongPollingSingleThreadUpdateConsumer {
                 case "/start" -> sendText(chatId,
                         "Ciao " + firstName + "! 👋 Benvenuto su @" + botUsername + " (v10.3.0)!");
                 case "/help"  -> sendText(chatId,
-                        "📚 Comandi disponibili:\n/start - Messaggio di benvenuto\n/info - Dettagli tecnici\n/menu - Tastiera interattiva");
+                        " Comandi disponibili:\n/start - Messaggio di benvenuto\n/info - Dettagli tecnici\n/menu - Tastiera interattiva");
                 case "/info"  -> sendText(chatId,
-                        "🤖 Powered by Java 25 + Maven + TelegramBots 10.3.0 + .env Singleton!");
+                        " Powered by Java 25 + Maven + TelegramBots 10.3.0 + .env Singleton!");
                 case "/menu"  -> sendInlineMenu(chatId);
                 default       -> sendText(chatId, "Echo: " + messageText);
             }
@@ -47,7 +47,7 @@ public class BotCiaoBot implements LongPollingSingleThreadUpdateConsumer {
             }
 
             if ("CHECK_STATUS".equals(callbackData)) {
-                sendText(chatId, "🟢 Sistema operativo! Token caricato correttamente da .env.");
+                sendText(chatId, " Sistema operativo! Token caricato correttamente da .env.");
             }
 
         }

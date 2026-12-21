@@ -12,7 +12,6 @@ public class Main {
 
         try (TelegramBotsLongPollingApplication botsApplication = new TelegramBotsLongPollingApplication()) {
 
-            /
             botsApplication.registerBot(botToken, new BotCiaoBot(botToken));
 
             System.out.println(" Bot @" + config.getBotUsername() + " avviato con successo (v10.3.0)!");
